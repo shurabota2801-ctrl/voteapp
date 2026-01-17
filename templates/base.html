@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>{% block title %}{{ title }}{% endblock %}</title>
+    </head>
+    <body>
+        <div>
+            <nav>
+                <div class="nav__left">
+                    <a href="/">Главная</a>
+                    <a href="/">Голосование</a>                  
+                </div>
+                <div class="nav__right">
+                    
+                </div>
+            </nav>
+        </div>
+        <div>
+            <main class="main">
+                {% block content %}
+                {% endblock %}
+            </main>
+        </div>
+    
+    </body>
+</html>
